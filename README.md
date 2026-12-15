@@ -32,7 +32,9 @@ detection into the software development lifecycle.
 - 2 actual repository commits scanned
 - Zero detected leaks in that repository scan
 
-Assessment commit: 80c4722.
+Local assessment commit: 80c4722.
+Jenkins verified commit: 8d88598.
+All 5 Jenkins stages passed.
 
 ## Setup
 
@@ -58,7 +60,7 @@ View the dashboard:
 ## Security Limitations
 
 Local Git hooks can be bypassed.
-Jenkins execution is pending verification.
+Jenkins CI passed all five stages at commit 8d88598.
 Required CI checks and branch protection
 are necessary for server-side enforcement.
 
