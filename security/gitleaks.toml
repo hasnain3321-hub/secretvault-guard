@@ -1,0 +1,10 @@
+title = "SecretVault Guard Security Policy"
+
+[extend]
+useDefault = true
+
+[[rules]]
+id = "secretvault-demo-token"
+description = "Synthetic demonstration credential"
+regex = '''SECRETVAULT_DEMO_[A-Za-z0-9]{24}'''
+keywords = ["SECRETVAULT_DEMO_"]
