@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SecretVault Guard</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#07111f;color:#e2e8f0;
+font-family:Arial,sans-serif}
+header{padding:30px 6%;background:#0f2035;
+border-bottom:1px solid #26384e}
+h1{color:#38bdf8;margin:0}
+main{max-width:1200px;margin:auto;padding:30px}
+.grid{display:grid;grid-template-columns:
+repeat(auto-fit,minmax(190px,1fr));gap:16px}
+.card,section{background:#101e30;padding:22px;
+border:1px solid #26384e;border-radius:12px}
+.metric{font-size:36px;color:#4ade80;
+font-weight:bold;margin:12px 0}
+section{margin-top:22px}
+h2{color:#38bdf8}
+table{width:100%;border-collapse:collapse}
+td,th{padding:14px;text-align:left;
+border-bottom:1px solid #26384e}
+.pass{color:#4ade80;font-weight:bold}
+.pending{color:#fbbf24}
+.flow{padding:20px;background:#07111f;
+border-radius:8px;line-height:2;color:#7dd3fc}
+footer{text-align:center;padding:25px;color:#94a3b8}
+small{color:#94a3b8}
+</style>
+</head>
+<body>
+<header>
+<h1>SECRET VAULT GUARD</h1>
+<p>Automated Credential Leakage Prevention System</p>
+</header>
+<main>
+<h2>Security Operations Overview</h2>
+<div class="grid">
+<div class="card">Security Tests
+<div class="metric">8/8</div>Verified</div>
+<div class="card">Test Success Rate
+<div class="metric">100%</div>Controlled tests</div>
+<div class="card">Repository Leaks
+<div class="metric">0</div>Detected in scanned history</div>
+<div class="card">Security Layers
+<div class="metric">2</div>Local gates + planned CI enforcement</div>
+</div>
+
+<section>
+<h2>Problem Statement</h2>
+<p>Accidentally committed credentials can remain
+exposed in Git history even after deletion
+from current source code.</p>
+<h2>Engineering Solution</h2>
+<p>SecretVault Guard integrates staged source
+scanning, Git pre-commit hooks and independent
+history verification into a secure development
+workflow.</p>
+</section>
+
+<section>
+<h2>Security Architecture</h2>
+<div class="flow">
+Developer Source Code<br>
+&#8595; Git Staging Area<br>
+&#8595; Pre-Commit Security Gate<br>
+&#8595; Gitleaks Secret Detection<br>
+&#8595; Secure Commit<br>
+&#8595; GitHub Repository<br>
+&#8595; Jenkins Independent Security Verification
+</div>
+</section>
+
+<section>
+<h2>Verified Security Assessment</h2>
+<table>
+<tr><th>Security Test</th><th>Result</th></tr>
+<tr><td>Clean source</td><td class="pass">PASS</td></tr>
+<tr><td>Synthetic secret detection</td><td class="pass">PASS</td></tr>
+<tr><td>Insecure commit prevention</td><td class="pass">PASS</td></tr>
+<tr><td>Remediated source</td><td class="pass">PASS</td></tr>
+<tr><td>Secure commit</td><td class="pass">PASS</td></tr>
+<tr><td>History detection</td><td class="pass">PASS</td></tr>
+<tr><td>Clean current source</td><td class="pass">PASS</td></tr>
+<tr><td>Historical secret detection</td><td class="pass">PASS</td></tr>
+<tr><td>Jenkins execution</td><td class="pending">PENDING</td></tr>
+</table>
+</section>
+
+<section>
+<h2>Technology Stack</h2>
+<p>Linux | Bash | Git | Docker | Gitleaks |
+Jenkins | Python | GitHub</p>
+<h2>AI-Assisted Engineering</h2>
+<p>AI-assisted security analysis and remediation
+guidance, independently verified using
+automated security tests.</p>
+<small>Historical assessment: commit 80c4722.
+Results reflect controlled tests and configured
+detection rules, not a guarantee of security.</small>
+</section>
+</main>
+<footer>
+Day 38/100 — DevSecOps Engineering Journey<br>
+Syed Muhammad Hasnain Abbas Naqvi
+</footer>
+</body>
+</html>
